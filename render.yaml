@@ -14,8 +14,9 @@ services:
         value: "3000"
       - key: INSTANCE_ID
         value: render1
+      # Render has more than one proxy hop. With 1, per-IP rate limits split across proxy addresses.
       - key: TRUST_PROXY
-        value: "1"
+        value: "3"
       - key: COOKIE_SECURE
         value: "true"
       - key: DEV_LOGIN

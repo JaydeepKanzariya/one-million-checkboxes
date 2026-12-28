@@ -3,7 +3,7 @@
 A real-time, multi-user grid of **1,000,000 checkboxes** (`1,000 × 1,000`). Every toggle is stored atomically in a 125 KB Redis bitmap via Lua, fanned out across stateless server instances with Redis Pub/Sub, batched into compact binary frames every 50 ms, and pushed to every connected browser over raw WebSockets. Authentication uses **OIDC Authorization Code + PKCE**, and three-layer rate limiting is built from scratch on Redis and in-memory token buckets.
 
 - **Live Deployment:** [https://one-million-checkboxes-jk.onrender.com](https://one-million-checkboxes-jk.onrender.com/) *(free tier: the first visit after ~15 minutes idle can take up to a minute to wake up)*
-- **YouTube Demo Video:** `https://youtu.be/<your-demo-video-id>` *(placeholder — ~4 min walkthrough)*
+- **YouTube Demo Video:** [https://youtu.be/mfh8suIq6w4](https://youtu.be/mfh8suIq6w4) *(under 2 minutes)*
 
 ![million/boxes landing page](./docs/screenshots/landing-desktop.png)
 
